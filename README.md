@@ -5,8 +5,7 @@ A responsive personal finance dashboard built as a frontend engineering screenin
 ---
 
 ## Live Demo
-
-> _Add your deployment link here (Vercel / Netlify)_
+[zorvyn-ledgerly.vercel.app](https://zorvyn-ledgerly.vercel.app)
 
 ---
 
