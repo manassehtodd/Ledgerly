@@ -10,8 +10,6 @@ A responsive personal finance dashboard built as a frontend engineering screenin
 ---
 
 ## Screenshots
-
-> _Add screenshots here after deployment_
 <img width="1901" height="967" alt="Screenshot 2026-04-05 170551" src="https://github.com/user-attachments/assets/a91380f9-0746-445d-8527-c02b8f0ccbda" />
 <img width="1897" height="927" alt="Screenshot 2026-04-05 171910" src="https://github.com/user-attachments/assets/aef41c58-562e-49c1-882b-faf09e95a338" />
 
