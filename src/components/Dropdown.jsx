@@ -50,7 +50,7 @@ export default function Dropdown() {
                 >
                   {/* Active role indicator dot */}
                   <span
-                    className={`h-1.5 w-1.5 rounded-full flex-shrink-0 ${
+                    className={`h-1.5 w-1.5 rounded-full shrink-0 ${
                       role === r ? "bg-teal-400" : "bg-transparent"
                     }`}
                   />
