@@ -48,7 +48,6 @@ A responsive personal finance dashboard built as a frontend engineering screenin
 | State management | Context API + `useState` |
 | Routing | React Router v6 |
 | Language | JavaScript (ES2022) |
-| AI | Claude AI |
 
 ---
 
