@@ -34,6 +34,7 @@ A responsive personal finance dashboard built as a frontend engineering screenin
 
 ### UX
 - **Nigerian Naira (₦) formatting** — all amounts use `en-NG` locale with `Intl.NumberFormat`
+- **Responsive Design** - all components and features are built to fit all types of devices.
 
 ---
 
