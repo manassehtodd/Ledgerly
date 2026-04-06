@@ -41,9 +41,9 @@ export default function Transactions() {
   const categories = [...new Set(transactions.map((t) => t.category))];
 
   const formatCurrency = (amount) =>
-    new Intl.NumberFormat("en-US", {
+    new Intl.NumberFormat("en-NG", {
       style: "currency",
-      currency: "USD",
+      currency: "NGN",
     }).format(amount);
 
   const renderActions = (transaction) => {
