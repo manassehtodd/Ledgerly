@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Routes, Route } from "react-router-dom";
 import { ArrowRightEndOnRectangleIcon } from "@heroicons/react/24/outline";
 import { ArrowLeftStartOnRectangleIcon } from "@heroicons/react/24/outline";
+import { Analytics } from "@vercel/analytics/react";
 
 import Dashboard from "./Pages/Dashboard";
 import Transactions from "./Pages/transaction";
@@ -41,7 +42,7 @@ export default function App() {
 
       </div>
     </div>
-
+    <Analytics />
     </div>
   );
 }
